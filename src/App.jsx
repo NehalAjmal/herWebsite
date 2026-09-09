@@ -10,7 +10,7 @@ import Terms from './Terms';
 import Contact from './Contact';
 
 function App() {
-  const [hash, setHash] = useState(window.location.hash);
+  const [hash, setHash] = useState(typeof window !== 'undefined' ? window.location.hash : '');
   const [isInstallModalOpen, setIsInstallModalOpen] = useState(false);
 
   // Simple scroll reveal effect
