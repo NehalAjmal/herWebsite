@@ -62,8 +62,8 @@ function App() {
         </p>
 
         <div className="cta-group" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.5rem' }}>
-          <button 
-            className="btn-secondary" 
+          <button
+            className="btn-secondary"
             style={{ background: 'var(--text-primary)', color: 'white' }}
             onClick={() => setIsInstallModalOpen(true)}
           >
@@ -78,7 +78,7 @@ function App() {
             <div className="install-modal-content" onClick={(e) => e.stopPropagation()}>
               <h3 style={{ margin: 0, fontSize: '1.5rem', color: 'var(--text-primary)' }}>How to Install HerBloom</h3>
               <p style={{ margin: '1rem 0 0 0', fontSize: '0.95rem', color: 'var(--text-secondary)' }}>Since HerBloom is not yet on the Play Store, you will need to "sideload" the app. It's safe and easy!</p>
-              
+
               <div className="install-steps">
                 <div className="step">
                   <div className="step-number">1</div>
@@ -102,8 +102,8 @@ function App() {
                   </div>
                 </div>
               </div>
-              
-              <a href="https://github.com/NehalAjmal/herWebsite/releases/download/v1.0.2/HerBloom-v.1.0.2.apk" download style={{ textDecoration: 'none', width: '100%', display: 'block', marginTop: '2rem' }}>
+
+              <a href="https://github.com/NehalAjmal/herWebsite/releases/download/v1.2.4/HerBloom-v.1.2.4.apk" download style={{ textDecoration: 'none', width: '100%', display: 'block', marginTop: '2rem' }}>
                 <button className="btn-download-massive" onClick={() => setIsInstallModalOpen(false)}>
                   <FaDownload size={20} />
                   Download APK Now
