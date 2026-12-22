@@ -20,7 +20,8 @@ export const PRIVACY = {
       title: '1. Who can use HerBloom',
       blocks: [
         { p: 'HerBloom is for people aged **18 or older**. We ask for your date of birth when you sign up and do not create accounts for anyone under 18.' },
-        { p: 'If we learn that an account belongs to someone under 18, we will delete it and its data.' },
+        { p: 'If we learn that an account belongs to someone under 18, we will delete it and its data. If you tell us during sign-up that you are under 18, the account you just made is deleted straight away.' },
+        { p: 'People under 18 can use **reading mode** to read our health guides. Reading mode needs no account, and we collect no personal information in it. The only thing saved is a setting on your own phone so the app opens in reading mode next time.' },
       ],
     },
     {
@@ -191,7 +192,7 @@ export const TERMS = {
       blocks: [
         {
           list: [
-            'You must be **18 or older** to use HerBloom.',
+            'You must be **18 or older** to create an account. People under 18 can read our health guides in reading mode, without an account.',
             'The information you give must be true and up to date.',
             'One account is for one person. Keep your password private.',
             'You are responsible for what happens in your account. Tell us straight away if you think someone else has used it.',
