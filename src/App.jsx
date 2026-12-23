@@ -103,7 +103,7 @@ function App() {
                 </div>
               </div>
 
-              <a href="https://github.com/NehalAjmal/herWebsite/releases/download/v1.2.4/HerBloom-v.1.2.4.apk" download style={{ textDecoration: 'none', width: '100%', display: 'block', marginTop: '2rem' }}>
+              <a href="https://github.com/NehalAjmal/herWebsite/releases/latest/download/HerBloom.apk" download style={{ textDecoration: 'none', width: '100%', display: 'block', marginTop: '2rem' }}>
                 <button className="btn-download-massive" onClick={() => setIsInstallModalOpen(false)}>
                   <FaDownload size={20} />
                   Download APK Now
